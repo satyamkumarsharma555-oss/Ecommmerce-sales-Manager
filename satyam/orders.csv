@@ -1,0 +1,7 @@
+Order_ID,Product,Category,Quantity,Price
+O1,Phone,Electronics,2,10000
+O2,Shirt,Fashion,5,500
+O3,Phone,Electronics,1,10000
+01,phone,electronics,2,10000.0
+02,shirt,fashion,5,5500.0
+03,phone,electronics,1,10000.0
